@@ -43,7 +43,7 @@ Once we have Security groups and IAM roles configured we can then create our ECS
 
 Once we have the cluster with traffic able to be routed to and from it, we can create the task and service to run our docker image. A task is just the ECS term for the docker image configuration we wish to run. We specify this in a template file that can be referenced by the created task. 
 
-[Task for Docker container](https://github.com/Guardian-Development/NewcastleUniversityDissertation/blob/master/TerraformInfrastructuret/task-definition/client-service-task.tpl)
+[Task for Docker container](https://github.com/Guardian-Development/NewcastleUniversityDissertation/blob/master/TerraformInfrastructuret/task-definitions/client-service-task.tpl)
 
 The final step is to create the ECS service which is what actually runs on the cluster and is associated with the task. With the service we also specify how many instances we wish to run and the load balancer we should forward traffic to. When we specify the load balancer we map the traffic from the containers port our application is listening on.
 
