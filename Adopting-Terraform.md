@@ -1,3 +1,5 @@
+![alt text](https://hyzxph.media.zestyio.com/Terraform_VerticalLogo_FullColor.B1rgyCrag.svg)
+
 # Overview 
 
 [Terraform Project](https://github.com/Guardian-Development/NewcastleUniversityDissertation/tree/master/TerraformInfrastructure)
