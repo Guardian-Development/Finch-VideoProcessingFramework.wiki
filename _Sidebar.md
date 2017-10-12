@@ -9,3 +9,4 @@ Dissertation Wiki
 - [[Adopting Play]]
 - [[Adopting Docker with sbt]]
 - [[Adopting ScalaJS]]
+- [[Adopting Jenkins in Docker]]
