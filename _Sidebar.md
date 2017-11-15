@@ -8,5 +8,7 @@ Dissertation Wiki
 - [[Adopting Terraform]]
 - [[Adopting Play]]
 - [[Adopting Docker with sbt]]
-- [[Adopting ScalaJS]]
 - [[Adopting Jenkins in Docker]]
+
+### Research Papers
+- [[Research Papers]]

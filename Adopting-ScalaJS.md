@@ -1,1 +1,0 @@
-Adopting ScalaJS
