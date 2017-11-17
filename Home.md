@@ -5,7 +5,9 @@ The overall production architecture can be found below.
 ![alt text](https://github.com/Guardian-Development/NewcastleUniversityDissertation/blob/master/TerraformInfrastructure/Diagram/InfrastructureDiagram.png)
 
 ## Service Architecture
-Will add image after its merged into master. Currently on video-streaming
+The micro service architecture can be found below. 
+![alt text](https://github.com/Guardian-Development/NewcastleUniversityDissertation/blob/master/TerraformInfrastructure/Diagram/ServiceArchitecture.png)
+
 
 ## Aims 
 - Investigate the application of Machine Learning on realtime video streams to provide autonomous intelligence and insights into user behaviour.
