@@ -10,6 +10,7 @@ The micro service architecture can be found below.
 
 
 ## Aims 
+# UPDATE ME AFTER PROPOSAL ACCEPTED
 - Investigate the application of Machine Learning on realtime video streams to provide autonomous intelligence and insights into user behaviour.
 
 ## Objectives 
