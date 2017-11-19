@@ -1,22 +1,22 @@
 # About Microservices, Containers and their Underestimated Imapact on Network Performance
 ### Nane Kratze, University of Applied Sciences, Lubeck Germany
 
-# Abstract
+## Abstract
 - Microservices are used to build complex, highly scalable, applications
 - Docker is the main tool for containerisation 
 - Look at the network impact a container can have on an architecture under high loads 
 
-# Introduction
+## Introduction
 - Study investigates impact of Linux containers on top of hypervisor based virtual machines logically connected by an encrypted overlay network 
 - HTTP and REST techniques used for decoupled communication 
 - Software Defined Virtual Network used is Weave as its only open source one capable of encryption at the time of the paper 
 
-# Findings 
+## Findings 
 - A non-negligable performance loss for data transfer rates. An additional container layer on top of a bare virtual machine reduces the performance to 80% (message size less than 100 kbytes) to 90% (for messages freater than 100 kbytes)
 - Containers show a significant higher performance impact on cross-zone deployments in IaaS clouds 
 - Containers have measuarable, non negligable, imapct on network performance 
 
-# Conclusion
+## Conclusion
 - Containers are stated to be lightweight but study shows containers imapct on network performance is non-neglible 
 - The impact of overlay networks can be even worst 
 - An SDVN solution showed a performance impact of about 30% to 70% 
