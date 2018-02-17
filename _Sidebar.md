@@ -1,7 +1,4 @@
 # Dissertation Wiki
-
-=====================
-
 - [[Home]]
 
 ## Getting Started
