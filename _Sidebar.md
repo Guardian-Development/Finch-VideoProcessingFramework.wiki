@@ -1,9 +1,11 @@
 # Dissertation Wiki
+
 - [[Home]]
 
 ## Getting Started
 
 - [[Video Processing]]
+- [[Kafka Deployment]]
 
 ## Technology Adoptions
 
