@@ -1,4 +1,4 @@
-# Kafka Deploymeny
+# Kafka Deployment
 
 The Kafka Deployment package allows for a multi-node kafka cluster to be deployed making use of Terraform.
 
